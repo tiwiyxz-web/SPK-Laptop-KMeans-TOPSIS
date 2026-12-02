@@ -65,7 +65,7 @@ streamlit run src/app.py
 ```
 
 ## Dokumentasi Penelitian
-Artikel penelitian lengkap tersedia pada folder `docs/` dengan nama `Artikel_Penelitian.pdf`.
+Artikel penelitian lengkap tersedia pada folder `docs/` dengan nama `Artikel_Penelitian_SPK_Laptop.pdf`.
 
 ## Penulis
 Naisya Nabila Pratiwi, Muja Adila Setiawan, dan Nur Hikmah Salam.
